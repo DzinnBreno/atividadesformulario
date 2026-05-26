@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Aluno</title>
+    <link rel="stylesheet" href="aluno.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Cadastro de Aluno</h1>
+
+        <form>
+            <!-- Dados Pessoais -->
+            <div class="section">
+                <div class="section-title">Dados Pessoais</div>
+
+                <div class="input-group">
+                    <label for="nome">Nome do aluno</label>
+                    <input type="text" id="nome" placeholder="Nome completo do aluno">
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label for="mae">Nome da mãe</label>
+                        <input type="text" id="mae" placeholder="Nome da mãe">
+                    </div>
+                    <div class="input-group">
+                        <label for="pai">Nome do pai</label>
+                        <input type="text" id="pai" placeholder="Nome do pai">
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label for="cpf">CPF</label>
+                        <input type="text" id="cpf" placeholder="000.000.000-00">
+                    </div>
+                    <div class="input-group">
+                        <label for="rg">RG</label>
+                        <input type="text" id="rg" placeholder="00.000.000-0">
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="nascimento">Data de nascimento</label>
+                    <input type="date" id="nascimento">
+                </div>
+            </div>
+
+            <!-- Informações Escolares -->
+            <div class="section">
+                <div class="section-title">Informações Escolares</div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label for="serie">Série</label>
+                        <select id="serie">
+                            <option value="">Selecione</option>
+                            <option value="1EF">1º ano Ensino Fundamental</option>
+                            <option value="2EF">2º ano Ensino Fundamental</option>
+                            <option value="3EF">3º ano Ensino Fundamental</option>
+                            <option value="4EF">4º ano Ensino Fundamental</option>
+                            <option value="5EF">5º ano Ensino Fundamental</option>
+                            <option value="6EF">6º ano Ensino Fundamental</option>
+                            <option value="7EF">7º ano Ensino Fundamental</option>
+                            <option value="8EF">8º ano Ensino Fundamental</option>
+                            <option value="9EF">9º ano Ensino Fundamental</option>
+                            <option value="1EM">1º ano Ensino Médio</option>
+                            <option value="2EM">2º ano Ensino Médio</option>
+                            <option value="3EM">3º ano Ensino Médio</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="turno">Turno</label>
+                        <select id="turno">
+                            <option value="">Selecione</option>
+                            <option value="matutino">Matutino</option>
+                            <option value="vespertino">Vespertino</option>
+                            <option value="noturno">Noturno</option>
+                            <option value="integral">Integral</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Endereço -->
+            <div class="section">
+                <div class="section-title">Endereço</div>
+
+                <div class="input-group">
+                    <label for="endereco">Endereço</label>
+                    <input type="text" id="endereco" placeholder="Rua, número, complemento">
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label for="bairro">Bairro</label>
+                        <input type="text" id="bairro" placeholder="Bairro">
+                    </div>
+                    <div class="input-group">
+                        <label for="cep">CEP</label>
+                        <input type="text" id="cep" placeholder="00000-000">
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label for="cidade">Cidade</label>
+                        <input type="text" id="cidade" placeholder="Cidade">
+                    </div>
+                    <div class="input-group">
+                        <label for="estado">Estado</label>
+                        <select id="estado">
+                            <option value="">Selecione</option>
+                            <option value="AC">Acre</option>
+                            <option value="AL">Alagoas</option>
+                            <option value="AP">Amapá</option>
+                            <option value="AM">Amazonas</option>
+                            <option value="BA">Bahia</option>
+                            <option value="CE">Ceará</option>
+                            <option value="DF">Distrito Federal</option>
+                            <option value="ES">Espírito Santo</option>
+                            <option value="GO">Goiás</option>
+                            <option value="MA">Maranhão</option>
+                            <option value="MT">Mato Grosso</option>
+                            <option value="MS">Mato Grosso do Sul</option>
+                            <option value="MG">Minas Gerais</option>
+                            <option value="PA">Pará</option>
+                            <option value="PB">Paraíba</option>
+                            <option value="PR">Paraná</option>
+                            <option value="PE">Pernambuco</option>
+                            <option value="PI">Piauí</option>
+                            <option value="RJ">Rio de Janeiro</option>
+                            <option value="RN">Rio Grande do Norte</option>
+                            <option value="RS">Rio Grande do Sul</option>
+                            <option value="RO">Rondônia</option>
+                            <option value="RR">Roraima</option>
+                            <option value="SC">Santa Catarina</option>
+                            <option value="SP">São Paulo</option>
+                            <option value="SE">Sergipe</option>
+                            <option value="TO">Tocantins</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="obs">Observações</label>
+                    <textarea id="obs" placeholder="Informações adicionais (opcional)"></textarea>
+                </div>
+            </div>
+
+            <div class="btn-group">
+                <button type="submit" class="btn-enviar">Enviar</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

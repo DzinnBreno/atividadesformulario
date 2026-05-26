@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.container {
+    background: #fff;
+    padding: 48px 44px 44px;
+    border-radius: 16px;
+    width: 680px;
+    border: 1px solid #d0d7de;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.container h1 {
+    text-align: center;
+    font-size: 26px;
+    color: #0f2027;
+    margin-bottom: 4px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #6b7b8d;
+    font-size: 14px;
+    margin-bottom: 32px;
+}
+
+.section {
+    margin-bottom: 26px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #e8ecf0;
+}
+
+.section:last-of-type {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.section-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #203a43;
+    margin-bottom: 14px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #2c5364;
+    display: inline-block;
+}
+
+.row {
+    display: flex;
+    gap: 16px;
+}
+
+.row .input-group {
+    flex: 1;
+}
+
+.input-group {
+    margin-bottom: 16px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 5px;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s;
+    font-family: inherit;
+    background: #fafafa;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus {
+    border-color: #2c5364;
+    background: #fff;
+}
+
+.input-group textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.input-group input[type="file"] {
+    padding: 8px;
+    background: #fff;
+}
+
+.input-group input[type="file"]::file-selector-button {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 6px;
+    background: #2c5364;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.check-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 24px;
+}
+
+.check-group label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    color: #555;
+    cursor: pointer;
+    font-weight: 400;
+}
+
+.check-group input {
+    width: 17px;
+    height: 17px;
+    accent-color: #2c5364;
+    cursor: pointer;
+}
+
+.btn-group {
+    text-align: center;
+    margin-top: 28px;
+}
+
+.btn-cadastrar {
+    padding: 13px 56px;
+    background: linear-gradient(135deg, #203a43, #2c5364);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-cadastrar:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(44, 83, 100, 0.4);
+}

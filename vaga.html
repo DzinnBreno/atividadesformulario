@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Vaga de Emprego</title>
+    <link rel="stylesheet" href="vaga.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Cadastro de Vaga de Emprego</h1>
+        <p class="subtitle">Preencha seus dados para se candidatar</p>
+
+        <form>
+            <!-- Dados Pessoais -->
+            <div class="section">
+                <div class="section-title">Dados Pessoais</div>
+
+                <div class="input-group">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" placeholder="Digite seu nome completo">
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label for="cpf">CPF</label>
+                        <input type="text" id="cpf" placeholder="000.000.000-00">
+                    </div>
+                    <div class="input-group">
+                        <label for="rg">RG</label>
+                        <input type="text" id="rg" placeholder="00.000.000-0">
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label for="nascimento">Data de nascimento</label>
+                        <input type="date" id="nascimento">
+                    </div>
+                    <div class="input-group">
+                        <label for="sexo">Sexo</label>
+                        <select id="sexo">
+                            <option value="">Selecione</option>
+                            <option value="feminino">Feminino</option>
+                            <option value="masculino">Masculino</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contato -->
+            <div class="section">
+                <div class="section-title">Contato</div>
+
+                <div class="input-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" placeholder="seu@email.com">
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label for="telefone">Telefone</label>
+                        <input type="tel" id="telefone" placeholder="(XX) XXXX-XXXX">
+                    </div>
+                    <div class="input-group">
+                        <label for="celular">Celular</label>
+                        <input type="tel" id="celular" placeholder="(XX) XXXXX-XXXX">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Endereço -->
+            <div class="section">
+                <div class="section-title">Endereço</div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label for="rua">Rua</label>
+                        <input type="text" id="rua" placeholder="Nome da rua">
+                    </div>
+                    <div class="input-group">
+                        <label for="numero">Número</label>
+                        <input type="text" id="numero" placeholder="Nº">
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label for="bairro">Bairro</label>
+                        <input type="text" id="bairro" placeholder="Bairro">
+                    </div>
+                    <div class="input-group">
+                        <label for="cidade">Cidade</label>
+                        <input type="text" id="cidade" placeholder="Cidade">
+                    </div>
+                    <div class="input-group">
+                        <label for="estado">Estado</label>
+                        <select id="estado">
+                            <option value="">Selecione</option>
+                            <option value="AC">Acre</option>
+                            <option value="AL">Alagoas</option>
+                            <option value="AP">Amapá</option>
+                            <option value="AM">Amazonas</option>
+                            <option value="BA">Bahia</option>
+                            <option value="CE">Ceará</option>
+                            <option value="DF">Distrito Federal</option>
+                            <option value="ES">Espírito Santo</option>
+                            <option value="GO">Goiás</option>
+                            <option value="MA">Maranhão</option>
+                            <option value="MT">Mato Grosso</option>
+                            <option value="MS">Mato Grosso do Sul</option>
+                            <option value="MG">Minas Gerais</option>
+                            <option value="PA">Pará</option>
+                            <option value="PB">Paraíba</option>
+                            <option value="PR">Paraná</option>
+                            <option value="PE">Pernambuco</option>
+                            <option value="PI">Piauí</option>
+                            <option value="RJ">Rio de Janeiro</option>
+                            <option value="RN">Rio Grande do Norte</option>
+                            <option value="RS">Rio Grande do Sul</option>
+                            <option value="RO">Rondônia</option>
+                            <option value="RR">Roraima</option>
+                            <option value="SC">Santa Catarina</option>
+                            <option value="SP">São Paulo</option>
+                            <option value="SE">Sergipe</option>
+                            <option value="TO">Tocantins</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Informações Profissionais -->
+            <div class="section">
+                <div class="section-title">Informações Profissionais</div>
+
+                <div class="input-group">
+                    <label for="escolaridade">Escolaridade</label>
+                    <select id="escolaridade">
+                        <option value="">Selecione</option>
+                        <option value="fundamental">Ensino Fundamental</option>
+                        <option value="medio">Ensino Médio</option>
+                        <option value="tecnico">Ensino Técnico</option>
+                        <option value="superior">Ensino Superior</option>
+                        <option value="pos">Pós-Graduação</option>
+                        <option value="mestrado">Mestrado</option>
+                        <option value="doutorado">Doutorado</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="cursos">Cursos</label>
+                    <textarea id="cursos" placeholder="Liste seus cursos e certificações"></textarea>
+                </div>
+
+                <div class="input-group">
+                    <label for="experiencia">Experiência profissional</label>
+                    <textarea id="experiencia" placeholder="Descreva sua experiência profissional"></textarea>
+                </div>
+
+                <div class="input-group">
+                    <label for="pretensao">Pretensão salarial</label>
+                    <input type="text" id="pretensao" placeholder="R$ 0,00">
+                </div>
+            </div>
+
+            <!-- Tecnologias -->
+            <div class="section">
+                <div class="section-title">Tecnologias</div>
+                <div class="check-group">
+                    <label><input type="checkbox" value="html"> HTML</label>
+                    <label><input type="checkbox" value="css"> CSS</label>
+                    <label><input type="checkbox" value="javascript"> JavaScript</label>
+                    <label><input type="checkbox" value="java"> Java</label>
+                    <label><input type="checkbox" value="python"> Python</label>
+                    <label><input type="checkbox" value="bd"> Banco de Dados</label>
+                </div>
+            </div>
+
+            <!-- Upload -->
+            <div class="section">
+                <div class="section-title">Envio</div>
+                <div class="input-group">
+                    <label for="curriculo">Currículo (PDF ou DOC)</label>
+                    <input type="file" id="curriculo" accept=".pdf,.doc,.docx">
+                </div>
+            </div>
+
+            <div class="btn-group">
+                <button type="submit" class="btn-cadastrar">Cadastrar</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

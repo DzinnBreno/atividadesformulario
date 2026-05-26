@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.container {
+    background: #fff;
+    padding: 48px 44px 44px;
+    border-radius: 16px;
+    width: 640px;
+    border: 1px solid #dde3ed;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.container h1 {
+    text-align: center;
+    font-size: 26px;
+    color: #1a365d;
+    margin-bottom: 32px;
+}
+
+.section {
+    margin-bottom: 28px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #e8ecf2;
+}
+
+.section:last-of-type {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.section-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #2b6cb0;
+    margin-bottom: 16px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #2b6cb0;
+    display: inline-block;
+}
+
+.row {
+    display: flex;
+    gap: 16px;
+}
+
+.row .input-group {
+    flex: 1;
+}
+
+.input-group {
+    margin-bottom: 16px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 5px;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s;
+    font-family: inherit;
+    background: #fafafa;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus {
+    border-color: #2b6cb0;
+    background: #fff;
+}
+
+.input-group textarea {
+    resize: vertical;
+    min-height: 70px;
+}
+
+.btn-group {
+    text-align: center;
+    margin-top: 28px;
+}
+
+.btn-enviar {
+    padding: 12px 48px;
+    background: #2b6cb0;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-enviar:hover {
+    background: #1a365d;
+}

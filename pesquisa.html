@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesquisa de Satisfação</title>
+    <link rel="stylesheet" href="pesquisa.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Pesquisa de Satisfação</h1>
+        <p class="subtitle">Sua opinião é muito importante para nós</p>
+
+        <form>
+            <div class="row">
+                <div class="input-group">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" placeholder="Seu nome">
+                </div>
+                <div class="input-group">
+                    <label for="idade">Idade</label>
+                    <input type="number" id="idade" placeholder="Sua idade" min="1" max="150">
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label>Nota (0 a 10)</label>
+                <div class="rating-balls">
+                    <input type="radio" name="nota" id="n0" value="0"><label for="n0">0</label>
+                    <input type="radio" name="nota" id="n1" value="1"><label for="n1">1</label>
+                    <input type="radio" name="nota" id="n2" value="2"><label for="n2">2</label>
+                    <input type="radio" name="nota" id="n3" value="3"><label for="n3">3</label>
+                    <input type="radio" name="nota" id="n4" value="4"><label for="n4">4</label>
+                    <input type="radio" name="nota" id="n5" value="5"><label for="n5">5</label>
+                    <input type="radio" name="nota" id="n6" value="6"><label for="n6">6</label>
+                    <input type="radio" name="nota" id="n7" value="7"><label for="n7">7</label>
+                    <input type="radio" name="nota" id="n8" value="8"><label for="n8">8</label>
+                    <input type="radio" name="nota" id="n9" value="9"><label for="n9">9</label>
+                    <input type="radio" name="nota" id="n10" value="10"><label for="n10">10</label>
+                </div>
+            </div>
+
+            <div class="fieldset-group">
+                <legend>Como você avalia nossos serviços?</legend>
+                <div class="radio-group">
+                    <label><input type="radio" name="avaliacao" value="excelente"> Excelente</label>
+                    <label><input type="radio" name="avaliacao" value="bom"> Bom</label>
+                    <label><input type="radio" name="avaliacao" value="regular"> Regular</label>
+                    <label><input type="radio" name="avaliacao" value="ruim"> Ruim</label>
+                </div>
+            </div>
+
+            <div class="fieldset-group">
+                <legend>O que você mais gostou?</legend>
+                <div class="check-group">
+                    <label><input type="checkbox" value="atendimento"> Atendimento</label>
+                    <label><input type="checkbox" value="qualidade"> Qualidade</label>
+                    <label><input type="checkbox" value="preco"> Preço</label>
+                    <label><input type="checkbox" value="ambiente"> Ambiente</label>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label for="opiniao">Sua opinião</label>
+                <textarea id="opiniao" placeholder="Compartilhe sua experiência conosco..."></textarea>
+            </div>
+
+            <div class="btn-group">
+                <button type="submit" class="btn btn-enviar">Enviar pesquisa</button>
+                <button type="reset" class="btn btn-limpar">Limpar</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
